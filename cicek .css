@@ -1,0 +1,85 @@
+.a{
+    background-color: rgb(255, 0, 0);
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 550px;
+    margin-left: 250px;
+    box-shadow: inset 10px 0 5px hwb(0 0% 48%);
+    border-radius: 25px;
+}
+.a p{
+    font-size: 2rem;
+    font-weight: 500;
+    color: black;
+    text-decoration: underline;
+    text-align: center;
+}
+.sap{
+    background-color: green;
+    width: 10px;
+    height: 200px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 15px;
+    margin-top: 200px;
+    margin-left: 240px;
+    box-shadow: inset 3px 0 20px greenyellow;
+}
+.yarpaq1{
+    width: 45px;
+    height: 40px;
+    margin-left: 10px;
+    background-color: greenyellow;
+    margin-top: 40px;
+    position: relative;
+    top: 40px;
+    border-radius: 150% 80%/ 140% 20%;
+    box-shadow: inset 10px 0 20px green;
+}
+.yarpaq2{
+    width: 45px;
+    height: 40px;
+    margin-left: -45px;
+    background-color: greenyellow;
+    margin-top: 40px;
+    border-radius: 150% 80%/ 140% 20%;
+    box-shadow: inset 10px 0 20px green;
+}
+.lecek1{
+    width: 40px;
+    height: 55px;
+    margin-left: 250px;
+    background-color: rgb(248, 226, 99);
+    margin-top: -240px;
+    border-radius: 110% 80%/ 140% 20%;
+    transform: rotate(10deg);
+    box-shadow: inset 5px 10px rgb(255, 224, 177);
+}
+.lecek2{
+    width: 40px;
+    height: 55px;
+    margin-left: 200px;
+    background-color: rgb(248, 226, 99);
+    margin-top: -55px;
+    border-radius: 110% 80%/ 140% 20%;
+    transform: rotate(120deg);
+    box-shadow: inset 5px 10px rgb(255, 224, 177);
+}
+.lecek3{
+    width: 40px;
+    height: 55px;
+    margin-left: 225px;
+    background-color: rgb(248, 226, 99);
+    margin-top: -55px;
+    border-radius: 110% 80%/ 140% 20%;
+    transform: rotate(160deg);
+    box-shadow: inset 10px 5px 7px rgb(255, 224, 177);
+}
+.a:hover{
+    transition: 0.6s ease;
+background-color: black;
+box-shadow: inset 25px 0 10px hwb(0 27% 72%);
+}
+.b p{
+    color: red;
+}
